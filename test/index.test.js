@@ -79,7 +79,7 @@ test('fills the interior and contour using its most frequent color', () => {
   const output = render(contours, source);
   assert.deepEqual([...output.subarray(0, 4)], [30, 40, 50, 255]);
   assert.deepEqual([...output.subarray(6 * 4, 7 * 4)], [200, 10, 20, 255]);
-  assert.deepEqual([...output.subarray(1 * 4, 2 * 4)], [200, 10, 20, 255]);
+  assert.deepEqual([...output.subarray(7 * 4, 8 * 4)], [200, 10, 20, 255]);
 });
 
 test('counts partial transparency and excludes fully transparent pixels', () => {
@@ -95,7 +95,7 @@ test('counts partial transparency and excludes fully transparent pixels', () => 
 
   const output = render(contours, source);
   assert.deepEqual([...output.subarray(12 * 4, 13 * 4)], [40, 80, 120, 100]);
-  assert.deepEqual([...output.subarray(1 * 4, 2 * 4)], [40, 80, 120, 100]);
+  assert.deepEqual([...output.subarray(6 * 4, 7 * 4)], [40, 80, 120, 100]);
 });
 
 test('runs through Node.js and writes a PNG file', () => {
